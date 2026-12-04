@@ -61,4 +61,4 @@
 **Ссылка на прототип**: [https://sisyphean0labor-web.github.io/DIG-Early-Concept/]  
 **Технология**: Unity WebGL, C#  
 **AI-инструменты**: DeepSeek
-**Исходный код**: [GitHub — по запросу]
+**Скрипты**: [https://github.com/sisyphean0labor-web/DIG-Early-Concept/tree/main/Scripts]
